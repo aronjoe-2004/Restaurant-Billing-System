@@ -85,3 +85,11 @@ This project demonstrates the use of:
 * User input/output
 * Basic billing logic
 * Arithmetic operations
+
+## Screenshots
+
+### Menu
+![Menu](screenshots/Menu.png)
+
+### Final Bill
+![Bill](screenshots/bill.png)
